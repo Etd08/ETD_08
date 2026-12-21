@@ -1,43 +1,196 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#070710">
-  <meta name="robots" content="noindex">
-  <title>ETD_08 | Redirecting</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body { min-height: 100%; margin: 0; }
-    body {
-      display: grid; place-items: center; min-height: 100vh;
-      background: #070710; color: #f4f2ff;
-      font: 500 14px/1.5 Inter, system-ui, sans-serif;
-      letter-spacing: .12em; text-align: center;
-    }
-    .status { opacity: .75; }
-    .brand { display: block; margin-bottom: 12px; font-size: 28px; font-weight: 800; letter-spacing: .08em; }
-    .brand span { color: #9b5cff; }
-  </style>
-  <script>
-    (() => {
-      // Screens up to 767px wide use the mobile-optimised hub.
-      const isMobileLayout = window.matchMedia('(max-width: 767px)').matches;
-      const destination = isMobileLayout
-        ? './Website%20Link%20Hub%20-%20Mobile%20version/'
-        : './Website%20Link%20Hub%20-%20Desktop%20version/';
-      window.location.replace(destination);
-    })();
-  </script>
+  <meta name="theme-color" content="#0b0d14">
+  <meta name="description" content="ETD_08 — The Digital Collection">
+
+  <title>ETD_08</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <div>
-    <span class="brand">ETD<span>_08</span></span>
-    <div class="status">SELECTING YOUR INTERFACE…</div>
-    <noscript>
-      <p>JavaScript is required for automatic device selection.</p>
-      <p><a href="./Website%20Link%20Hub%20-%20Mobile%20version/">Mobile Hub</a> · <a href="./Website%20Link%20Hub%20-%20Desktop%20version/">Desktop Hub</a></p>
-    </noscript>
+
+<body class="is-loading">
+
+  <!-- SCI-FI BOOT SCREEN -->
+  <div class="boot-screen" id="bootScreen">
+
+    <div class="boot-grid"></div>
+    <div class="boot-scanline"></div>
+
+    <div class="boot-content">
+
+      <div class="boot-top-label">
+        <span class="boot-live-dot"></span>
+        ETD_08 // SYSTEM BOOT
+      </div>
+
+      <div class="reactor">
+        <div class="reactor-ring ring-one"></div>
+        <div class="reactor-ring ring-two"></div>
+        <div class="reactor-ring ring-three"></div>
+
+        <div class="reactor-cross cross-one"></div>
+        <div class="reactor-cross cross-two"></div>
+
+        <div class="reactor-core">
+          <span>08</span>
+        </div>
+      </div>
+
+      <h1 class="boot-title">ETD<span>_08</span></h1>
+
+      <p class="boot-subtitle">THE DIGITAL COLLECTION</p>
+
+      <div class="boot-progress">
+        <div class="boot-progress-fill"></div>
+      </div>
+
+      <div class="boot-progress-info">
+        <span id="bootStatus">INITIALIZING SYSTEM</span>
+        <span id="bootPercent">00%</span>
+      </div>
+
+      <div class="boot-terminal">
+        <span class="terminal-arrow">›</span>
+        <span id="bootMessage">Establishing secure connection...</span>
+        <span class="terminal-cursor"></span>
+      </div>
+
+      <div class="boot-footer">
+        <span>ALL SYSTEMS READY</span>
+        <span>V0.1</span>
+        <span>MADE BY TANMAY</span>
+      </div>
+
+    </div>
   </div>
+  <!-- END BOOT SCREEN -->
+
+
+  <!-- AMBIENT BACKGROUND -->
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+
+  <!-- LIQUID GLASS BRAND HEADER -->
+  <div class="liquid-deck">
+
+    <header class="topbar">
+
+      <a href="#" class="mini-brand">
+        ETD<span>_08</span>
+      </a>
+
+      <div class="header-actions">
+
+        <a
+          href="https://etd08.github.io/ETD_08/About-ETD/"
+          class="desktop-button glass what-is-etd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="how-to-icon">ⓘ</span>
+          <span>What is ETD?</span>
+        </a>
+
+        <a
+          href="https://etd08.github.io/ETD_08/how-to/"
+          class="desktop-button glass"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="how-to-icon">↗</span>
+          <span>Enter "How-To?"</span>
+        </a>
+
+        <button
+          class="theme-toggle glass"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle dark/light mode"
+        >
+          <span id="themeIcon">☼</span>
+        </button>
+
+      </div>
+
+    </header>
+
+  </div>
+  <!-- END LIQUID GLASS BRAND HEADER -->
+
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <section class="collection">
+
+      <!-- WEBSITES HEADING + FORMAT CONTROLS -->
+      <div class="section-heading">
+
+        <div>
+          <p class="section-label">ALL LIVE</p>
+          <h2>Websites</h2>
+        </div>
+
+        <div class="format-controls">
+
+          <span class="format-label">FORMAT</span>
+
+          <select
+            id="assemblySelect"
+            class="format-select"
+            aria-label="Assembly"
+          >
+            <option value="with-image" selected>With Image</option>
+            <option value="without-image">Without Image</option>
+          </select>
+
+          <select
+            id="sortSelect"
+            class="format-select"
+            aria-label="Sort by"
+          >
+            <option value="recent" selected>Recent Uploads</option>
+            <option value="oldest">Oldest Uploads</option>
+            <option value="az">A–Z</option>
+            <option value="za">Z–A</option>
+          </select>
+
+        </div>
+
+      </div>
+      <!-- END SECTION HEADING -->
+
+
+      <!-- PROJECT CARDS -->
+      <div class="site-list" id="siteList">
+        <!-- Website entries are generated by script.js -->
+      </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+      <div class="footer-line"></div>
+
+      <p>
+        ETD_08 <span>·</span> MADE BY TANMAY
+      </p>
+
+    </footer>
+
+  </main>
+  <!-- END MAIN CONTENT -->
+
 </body>
 </html>
