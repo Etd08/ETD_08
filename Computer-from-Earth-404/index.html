@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computer from Earth_404</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23061018'/><path d='M7 9l9 15 9-15' fill='none' stroke='%2357d6e8' stroke-width='3'/></svg>">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/boot.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <link rel="stylesheet" href="css/windows.css">
+  <link rel="stylesheet" href="css/applications.css">
+  <link rel="stylesheet" href="css/ending.css">
+</head>
+<body>
+  <section id="intro" class="screen" hidden></section>
+  <section id="boot" class="screen" hidden></section>
+  <section id="login" class="screen" hidden></section>
+  <main id="desktop" class="screen" hidden>
+    <div id="icons"></div>
+    <div id="windows"></div>
+    <div id="toasts" aria-live="polite"></div>
+    <div id="panel" class="pop" hidden></div>
+    <div id="startmenu" class="pop" hidden></div>
+    <nav id="taskbar">
+      <button id="btn-start" aria-label="Start menu"><span class="logo">V</span></button>
+      <div id="running"></div>
+      <div id="tray">
+        <button id="btn-network" title="Network: Unknown Location">⌁ <span>Unknown Location</span></button>
+        <button id="btn-battery" title="Battery: Charging via CO2">▮ <span>Charging via CO2</span></button>
+        <button id="btn-sound" aria-label="Toggle sound"></button>
+        <button id="btn-notes" title="Notifications">Alerts <b id="badge" hidden>0</b></button>
+        <div id="clock"><b></b><small></small></div>
+      </div>
+    </nav>
+  </main>
+  <section id="off" class="screen" hidden><button id="power">⏻ Power on</button></section>
+  <div id="finale" hidden></div>
+  <section id="end" class="screen" hidden></section>
+  <div id="menu" class="pop" hidden></div>
+  <div id="modal" hidden></div>
+  <div id="brightness"></div>
+  <noscript><p style="padding:24px">This game needs JavaScript.</p></noscript>
+
+  <script src="data/files.js"></script>
+  <script src="data/sites.js"></script>
+  <script src="data/puzzles.js"></script>
+  <script src="data/genesis.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/window-manager.js"></script>
+  <script src="js/puzzle-engine.js"></script>
+  <script src="js/explorer.js"></script>
+  <script src="js/browser.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/apps.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/boot.js"></script>
+  <script src="js/ending.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

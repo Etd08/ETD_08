@@ -1,0 +1,23 @@
+#intro, #boot, #login, #off { display: grid; place-items: center; overflow: auto; padding: 20px; background: radial-gradient(circle at 50% 40%, #0b1d29, #02060a 70%); }
+.note-card { max-width: 520px; text-align: center; margin: auto; animation: appear 1.6s both; }
+.note-card svg { width: min(320px, 90%); margin-bottom: 14px; filter: drop-shadow(0 20px 24px #000); }
+.note-card p { font-size: 17px; line-height: 1.75; margin-bottom: 24px; }
+.note-card strong { font-weight: 800; }
+.boot-core { text-align: center; width: min(420px, 100%); }
+.boot-core h1 { letter-spacing: .45em; padding-left: .45em; font-size: clamp(26px, 6vw, 40px); animation: appear 1.4s both; }
+.boot-line { color: var(--muted); }
+.boot-core pre { text-align: left; font: 12px/1.7 ui-monospace, Consolas, monospace; color: var(--accent); min-height: 110px; margin: 18px auto 0; width: max-content; max-width: 100%; }
+.rings { width: 130px; height: 130px; margin: 0 auto 22px; position: relative; display: grid; place-items: center; font-size: 34px; font-weight: 800; color: var(--accent); }
+.rings i { position: absolute; inset: 0; border-radius: 50%; border: 2px solid transparent; border-top-color: var(--accent); animation: spin 1.6s linear infinite; }
+.rings i:nth-child(2) { inset: 12px; animation-duration: 2.3s; animation-direction: reverse; border-top-color: var(--blue); }
+.rings i:nth-child(3) { inset: 24px; animation-duration: 3s; }
+.progress { height: 6px; background: #ffffff14; border-radius: 3px; overflow: hidden; margin: 18px 0 10px; }
+.progress i { display: block; height: 100%; width: 95%; background: var(--accent); }
+.login-card, .profile { margin: auto; width: min(320px, 100%); display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.profile { width: min(400px, 100%); border: 1px solid var(--line); background: var(--panel); padding: 22px; border-radius: 8px; }
+.avatar { width: 76px; height: 76px; border-radius: 50%; border: 2px solid var(--accent); margin: 0 auto; display: grid; place-items: center; font-size: 30px; font-weight: 700; flex: none; }
+.error { color: var(--bad); min-height: 22px; }
+.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes appear { from { opacity: 0; transform: translateY(14px); } }

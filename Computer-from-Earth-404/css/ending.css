@@ -1,0 +1,18 @@
+#finale { position: fixed; inset: 0; z-index: 9200; pointer-events: none; overflow: hidden; }
+.unstable #finale { pointer-events: auto; cursor: none; }
+#finale.dead { background: #000; pointer-events: auto; }
+#count { position: absolute; left: 50%; top: 36px; transform: translateX(-50%); text-align: center; background: #14060aee; border: 1px solid var(--bad); border-radius: 8px; padding: 10px 34px; white-space: nowrap; }
+#count b { display: block; font: 800 clamp(48px, 9vw, 88px)/1.1 ui-monospace, Consolas, monospace; color: var(--bad); } #count span { letter-spacing: .25em; }
+.glitching #icons, .glitching .win, .glitching #taskbar { animation: jitter 2.3s steps(2) infinite; }
+.unstable #icons, .unstable .win, .unstable #taskbar, .unstable #count { animation: jitter .5s steps(2) infinite; }
+@keyframes jitter { 0%, 84%, 100% { transform: none; filter: none; } 88% { transform: translateX(-6px); filter: hue-rotate(80deg); } 93% { transform: translateX(5px) skewX(1deg); } }
+.unstable #count { animation: none; transform: translateX(-52%) skewX(-6deg); }
+.blackout { position: absolute; inset: 0; background: #000; opacity: .85; z-index: 5; }
+.intruder { position: absolute; width: min(300px, 34%); min-width: 200px; background: #0b151e; border: 1px solid var(--bad); border-radius: 6px; padding: 10px; box-shadow: 0 10px 40px #000c; animation: appear .12s; }
+.intruder pre { font: 11px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; max-height: 100px; overflow: hidden; color: var(--muted); }
+.hacked { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 6; background: #24040a; border: 2px solid var(--bad); color: var(--bad); font-size: clamp(46px, 10vw, 110px); font-weight: 900; letter-spacing: .12em; padding: 20px 50px; }
+.wipe { position: absolute; inset: 0; background: #030102; padding: 30px max(20px, 12vw); font-family: ui-monospace, Consolas, monospace; } .wipe h2 { color: var(--bad); } .wipe .progress i { width: 0; background: var(--bad); }
+.wipe p { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid #ff6f8222; } .wipe em { color: var(--bad); font-style: normal; }
+#end { display: grid; place-items: center; background: #000; text-align: center; padding: 24px; overflow: auto; }
+#end h1 { font-size: clamp(48px, 11vw, 96px); letter-spacing: .14em; } #end h2 { color: var(--bad); margin-bottom: 18px; } #end p { max-width: 520px; margin: 0 auto 28px; color: var(--muted); }
+#off { background: #000; }

@@ -16,6 +16,15 @@ const sites = [
     icon: "🎮",
     status: "LIVE",
     date: "2026-10-20"
+  },
+  {
+    name: "Computer from Earth_404",
+    description: "Ever Wondered of using a laptop of any another Earth? Well, here it is. Start the system and find the truth about how it reached here?",
+    url: "https://etd08.github.io/ETD_08/Computer-from-Earth-404/",
+    image: "assets/images/computer-from-earth-404.png",
+    icon: "💻",
+    status: "LIVE",
+    date: "2026-12-26"
   }
 ];
 
