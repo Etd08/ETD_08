@@ -37,10 +37,10 @@ const sites = [
   },
   {
     name: "Control Room",
-    description: "Wanna control everything? Here it is!",
+    description: "What if you can control things like gravity, time, etc. and make the system work?",
     url: "https://etd08.github.io/ETD_08/control-room/",
     image: "assets/images/control-room.png",
-    icon: "💻",
+    icon: "🎛️",
     status: "LIVE",
     date: "2026-12-27"
   },
