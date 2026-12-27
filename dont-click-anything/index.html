@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Don't Click Anything — ETD Experiment № 004</title>
+<meta name="description" content="You were told not to click. And yet, here we are.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle cx='5' cy='5' r='4' fill='%23ff3b3b'/></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@800&display=swap">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header>
+  <button class="plain" id="expno">ETD EXPERIMENT № 004</button>
+  <nav>
+    <button class="plain" id="sound" aria-pressed="false">Sound: off</button>
+    <button class="plain" id="achbtn">Achievements</button>
+    <button class="plain" id="menubtn">Menu</button>
+  </nav>
+</header>
+<main>
+  <h1>DON'T CLICK ANYTHING.</h1>
+  <div id="say" aria-live="polite"><b id="who"></b><p id="line"></p></div>
+  <div id="area"></div>
+</main>
+<footer><button class="plain" id="deco" aria-label="A small decorative star">✦</button><span id="progress"></span></footer>
+<div id="toasts" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<noscript>This game needs JavaScript. The button is very disappointed.</noscript>
+<script src="data/events.js"></script>
+<script src="data/achievements.js"></script>
+<script src="js/core.js"></script>
+<script src="js/mini-games.js"></script>
+<script src="js/control-room.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/endings.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

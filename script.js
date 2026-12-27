@@ -21,11 +21,29 @@ const sites = [
     name: "Computer from Earth_404",
     description: "Ever Wondered of using a laptop of any another Earth? Well, here it is. Start the system and find the truth about how it reached here?",
     url: "https://etd08.github.io/ETD_08/Computer-from-Earth-404/",
-    image: "assets/images/computer-from-earth-404.png",
+    image: "assets/images/Computer-from-earth-404.png",
     icon: "💻",
     status: "LIVE",
     date: "2026-12-26"
-  }
+  },
+  {
+    name: "Don't Click Anything",
+    description: "Their is a button. Wonder clicking it? Well, find it out...",
+    url: "https://etd08.github.io/ETD_08/dont-click-anything/",
+    image: "assets/images/dont-click-anything.png",
+    icon: "🔘",
+    status: "LIVE",
+    date: "2026-12-26"
+  },
+  {
+    name: "Control Room",
+    description: "Wanna control everything? Here it is!",
+    url: "https://etd08.github.io/ETD_08/control-room/",
+    image: "assets/images/control-room.png",
+    icon: "💻",
+    status: "LIVE",
+    date: "2026-12-26"
+  },
 ];
 
 // Generate website entries.

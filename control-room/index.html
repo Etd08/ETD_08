@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETD Experiment 002 — The Control Room</title>
+<link rel="icon" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@600;800&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/panels.css">
+</head>
+<body>
+<noscript>This experiment needs JavaScript.</noscript>
+<section id="boot" class="overlay">
+  <p class="kicker">ETD EXPERIMENT 002</p>
+  <h1>THE CONTROL ROOM</h1>
+  <div id="bootLog"></div>
+  <button id="enter" class="btn master" type="button">Take control</button>
+</section>
+<div id="app">
+  <header>
+    <div class="brand">THE CONTROL ROOM</div>
+    <button id="sound" class="btn" type="button">Sound: off</button>
+    <dl class="readouts">
+      <div><dt>Stability</dt><dd id="rStab"></dd></div>
+      <div><dt>Load / Cap</dt><dd id="rPower"></dd></div>
+      <div><dt>Heat</dt><dd id="rHeat"></dd></div>
+      <div><dt>Found</dt><dd id="rFound"></dd></div>
+    </dl>
+  </header>
+  <nav id="nav" aria-label="Departments"></nav>
+  <div id="alert" role="alert" hidden></div>
+  <main>
+    <section class="monitor">
+      <h2 id="title"></h2>
+      <div class="glass"><canvas id="screen" role="img"></canvas></div>
+      <p id="active"></p>
+      <div class="core"><b>C.O.R.E.</b><p id="coreText" aria-live="polite"></p></div>
+    </section>
+    <section id="controls" class="deck" aria-label="Controls"></section>
+  </main>
+  <footer>
+    <button class="btn" type="button" data-view="discoveries">Discoveries</button>
+    <button class="btn" type="button" data-view="missions">Missions</button>
+    <button class="btn" type="button" data-view="logs">Logs</button>
+    <button class="btn" type="button" data-view="master">Master Control</button>
+    <button class="btn" type="button" data-view="settings">Settings</button>
+  </footer>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle"></h2><button id="close" class="btn" type="button">Close</button></div>
+  <div id="modalBody"></div>
+</dialog>
+<section id="finale" class="overlay" hidden></section>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/data/controls.js"></script>
+<script src="js/data/content.js"></script>
+<script src="js/engine/state.js"></script>
+<script src="js/engine/sim.js"></script>
+<script src="js/engine/core.js"></script>
+<script src="js/ui/audio.js"></script>
+<script src="js/ui/visuals.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
